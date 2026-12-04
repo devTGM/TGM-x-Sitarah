@@ -150,6 +150,15 @@
     "categories_cards_7yMdGi": {
       "type": "categories-cards",
       "blocks": {
+        "category_i4XCwg": {
+          "type": "category",
+          "settings": {
+            "collection": "mallika",
+            "image": "shopify://shop_images/Velvet_Elegance_with_Diet_Coke.png",
+            "title": "",
+            "link": ""
+          }
+        },
         "category_bJGTBD": {
           "type": "category",
           "settings": {
@@ -251,6 +260,7 @@
         }
       },
       "block_order": [
+        "category_i4XCwg",
         "category_bJGTBD",
         "category_zh8wAH",
         "category_pagzM6",
