@@ -176,6 +176,64 @@
         "padding_bottom": 36
       }
     },
+    "1740900903e105feb0": {
+      "type": "apps",
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_qDM4GY": {
+          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block/20db8a72-315a-4364-8885-64219ee48303",
+          "settings": {
+            "heading": "LIVE FROM THE STUDIO",
+            "subheading": "",
+            "widget-identity": "wgt_default",
+            "template-type": "template-f",
+            "title-font-size": 23,
+            "title-font-size-portrait": 23,
+            "subtitle-font-size": 8,
+            "subtitle-font-size-portrait": 8,
+            "landscape-padding": 40,
+            "top-bottom-padding": 20,
+            "scroll-video-tile-size": 80,
+            "scroll-video-tile-size-portrait": 80,
+            "min-height": 380
+          }
+        }
+      },
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_qDM4GY"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "featured_collection_nDBKaj": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "CHANDRIKA - ETHEREAL ELEGANCE",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "chandrika",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 24,
+        "padding_bottom": 36
+      }
+    },
     "collection_list_FKik3G": {
       "type": "collection-list",
       "blocks": {
@@ -224,6 +282,34 @@
         "padding_bottom": 36
       }
     },
+    "featured_collection_9LebLz": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "<strong>TYOHAR- FESTIVE EDIT '26</strong>",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "tyohar",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 24,
+        "padding_bottom": 36
+      }
+    },
     "featured_collection_JTww8M": {
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
@@ -253,92 +339,6 @@
         "padding_bottom": 36
       }
     },
-    "1740900903e105feb0": {
-      "type": "apps",
-      "blocks": {
-        "whatmore_shoppable_videos_app_block_qDM4GY": {
-          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block/20db8a72-315a-4364-8885-64219ee48303",
-          "settings": {
-            "heading": "Shop the Collection Live",
-            "subheading": "W",
-            "widget-identity": "wgt_default",
-            "template-type": "template-f",
-            "title-font-size": 20,
-            "title-font-size-portrait": 23,
-            "subtitle-font-size": 18,
-            "subtitle-font-size-portrait": 14,
-            "landscape-padding": 40,
-            "top-bottom-padding": 20,
-            "scroll-video-tile-size": 80,
-            "scroll-video-tile-size-portrait": 80,
-            "min-height": 380
-          }
-        }
-      },
-      "block_order": [
-        "whatmore_shoppable_videos_app_block_qDM4GY"
-      ],
-      "settings": {
-        "include_margins": true
-      }
-    },
-    "featured_collection_nDBKaj": {
-      "type": "featured-collection",
-      "disabled": true,
-      "settings": {
-        "title": "CHANDRIKA - ETHEREAL ELEGANCE",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "chandrika",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "full_width": true,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "color_scheme": "background-1",
-        "image_ratio": "portrait",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "enable_quick_add": false,
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 24,
-        "padding_bottom": 36
-      }
-    },
-    "featured_collection_9LebLz": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "<strong>TYOHAR- FESTIVE EDIT '26</strong>",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "tyohar",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "full_width": true,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "color_scheme": "background-1",
-        "image_ratio": "portrait",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "enable_quick_add": false,
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 24,
-        "padding_bottom": 36
-      }
-    },
     "categories_cards_7yMdGi": {
       "type": "categories-cards",
       "blocks": {
@@ -346,7 +346,7 @@
           "type": "category",
           "settings": {
             "collection": "mallika",
-            "image": "shopify://shop_images/Velvet_Elegance_with_Diet_Coke.png",
+            "image": "shopify://shop_images/SITARAH_-_1167_621583ff-01ee-4309-b750-2011a071e5fd.jpg",
             "title": "",
             "link": ""
           }
@@ -467,7 +467,7 @@
       ],
       "name": "Categories Cards",
       "settings": {
-        "title": "CURATED FOR YOU",
+        "title": "<strong>EXPLORE MORE</strong>",
         "heading_size": "h1",
         "heading_alignment": "center",
         "columns_desktop": 5,
@@ -476,7 +476,7 @@
         "title_font_weight": "700",
         "title_transform": "uppercase",
         "title_color": "#121212",
-        "title_hover_color": "#58021e",
+        "title_hover_color": "#48080C",
         "padding_top": 36,
         "padding_bottom": 36,
         "padding_side": 8,
@@ -564,7 +564,7 @@
         "text_JgGCta"
       ],
       "settings": {
-        "image": "shopify://shop_images/0Q4A1746.jpg",
+        "image": "shopify://shop_images/SITARAH_-_1068_1.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -828,11 +828,11 @@
   "order": [
     "4862cca1-87c2-43ba-be8e-985e5ed256c5",
     "featured_collection_hegMgT",
-    "collection_list_FKik3G",
-    "featured_collection_JTww8M",
     "1740900903e105feb0",
     "featured_collection_nDBKaj",
+    "collection_list_FKik3G",
     "featured_collection_9LebLz",
+    "featured_collection_JTww8M",
     "categories_cards_7yMdGi",
     "175738555978e112fd",
     "featured_collection_Ct3xPy",
