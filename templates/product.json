@@ -27,15 +27,15 @@
           "type": "price",
           "settings": {}
         },
+        "bf_size_charts_block_bHyYNY": {
+          "type": "shopify://apps/bf-size-charts/blocks/block/47ee4f2e-eb5e-41af-9beb-e2786646bf2a",
+          "settings": {}
+        },
         "variant_picker": {
           "type": "variant_picker",
           "settings": {
             "picker_type": "button"
           }
-        },
-        "bf_size_charts_block_bHyYNY": {
-          "type": "shopify://apps/bf-size-charts/blocks/block/47ee4f2e-eb5e-41af-9beb-e2786646bf2a",
-          "settings": {}
         },
         "quantity_selector": {
           "type": "quantity_selector",
@@ -176,8 +176,8 @@
         "title",
         "sku_rJcMDk",
         "price",
-        "variant_picker",
         "bf_size_charts_block_bHyYNY",
+        "variant_picker",
         "quantity_selector",
         "essential_upsell_app_block_4VH6bi",
         "buy_buttons",
@@ -204,7 +204,7 @@
       ],
       "settings": {
         "enable_sticky_info": true,
-        "color_scheme": "scheme-1",
+        "color_scheme": "accent-2",
         "media_size": "large",
         "constrain_to_viewport": false,
         "media_fit": "contain",
