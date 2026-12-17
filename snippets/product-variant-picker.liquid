@@ -25,7 +25,7 @@
         {%- assign option_name_downcase = option.name | downcase -%}
         <fieldset class="js product-form__input{% if option_name_downcase == 'size' %} product-form__input--size{% endif %}">
           {%- if option_name_downcase == 'size' -%}
-            <div class="form__label-wrapper" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 0.8rem;">
+            {% comment %} <div class="form__label-wrapper" style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 0.8rem;">
               <legend class="form__label" style="margin: 0; padding: 0;">{{ option.name }}</legend>
               <modal-opener data-modal="#PopupModal-SizeChart">
                 <button
@@ -38,7 +38,7 @@
                   Size Chart
                 </button>
               </modal-opener>
-            </div>
+            </div> {% endcomment %}
           {%- else -%}
             <legend class="form__label">{{ option.name }}</legend>
           {%- endif -%}
