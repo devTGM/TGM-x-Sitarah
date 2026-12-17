@@ -33,6 +33,10 @@
             "picker_type": "button"
           }
         },
+        "bf_size_charts_block_bHyYNY": {
+          "type": "shopify://apps/bf-size-charts/blocks/block/47ee4f2e-eb5e-41af-9beb-e2786646bf2a",
+          "settings": {}
+        },
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {}
@@ -166,10 +170,6 @@
         "judge_me_reviews_preview_badge_c9VJDJ": {
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {}
-        },
-        "salepify_free_gift_block_ywUMNx": {
-          "type": "shopify://apps/tek-labs-gifts-upsell/blocks/free-gift.block/f616e94d-36ae-45cb-9d98-57804196c7a7",
-          "settings": {}
         }
       },
       "block_order": [
@@ -177,6 +177,7 @@
         "sku_rJcMDk",
         "price",
         "variant_picker",
+        "bf_size_charts_block_bHyYNY",
         "quantity_selector",
         "essential_upsell_app_block_4VH6bi",
         "buy_buttons",
@@ -196,8 +197,7 @@
         "collapsible_tab_TxL3XK",
         "collapsible_tab_Tn4iX6",
         "share",
-        "judge_me_reviews_preview_badge_c9VJDJ",
-        "salepify_free_gift_block_ywUMNx"
+        "judge_me_reviews_preview_badge_c9VJDJ"
       ],
       "custom_css": [
         "h1 {font-size: 25px;}"
